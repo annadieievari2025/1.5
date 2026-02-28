@@ -1,0 +1,7 @@
+﻿  main.cpp
+  RightAngled.cpp
+  Triangle.cpp
+  Triangle.h
+  Generating Code...
+1.5\x64\Debug\Triangle.obj : warning LNK4042: object specified more than once; extras ignored
+  1.5.vcxproj -> C:\Users\Анна\OneDrive\Desktop\LABS\ООП\Тема 1\1.5\1.5\x64\Debug\1.5.exe
